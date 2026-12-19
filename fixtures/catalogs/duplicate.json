@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "browshelf.sample",
+  "name": "Sample games",
+  "description": "A selection from the offline shelf.",
+  "author": "BrowShelf",
+  "version": "1.0",
+  "updatedAt": "2026-12-17T00:00:00Z",
+  "games": [
+    {
+      "id": "krillion",
+      "title": "Krillion",
+      "url": "https://krillion.io/",
+      "description": "Give answers to a trivia prompt and see how deep you can dive by finding rare ones.",
+      "category": "Trivia",
+      "tags": [
+        "quiz",
+        "rare answers",
+        "ocean"
+      ],
+      "daily": true
+    },
+    {
+      "id": "krillion",
+      "title": "Krillion",
+      "url": "https://krillion.io/",
+      "description": "Give answers to a trivia prompt and see how deep you can dive by finding rare ones.",
+      "category": "Trivia",
+      "tags": [
+        "quiz",
+        "rare answers",
+        "ocean"
+      ],
+      "daily": true
+    }
+  ]
+}

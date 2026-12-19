@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="144" viewBox="-12 -14 720 144" role="img" aria-label="BrowShelf">
+  <path fill="#19151F" fill-rule="evenodd" transform="translate(0 0)" d="M0 20 Q0 10 10 10 H41 C62 10 74 20 74 36 Q74 51 61 57 C72 60 79 68 79 81 C79 100 65 110 44 110 H10 Q0 110 0 100 Z M22 29 V49 H40 Q52 49 52 39 Q52 29 40 29 Z M22 67 V91 H43 Q56 91 56 79 Q56 67 43 67 Z"/>
+  <path fill="#19151F" fill-rule="evenodd" transform="translate(89 0)" d="M0 45 C0 32 19 31 20 44 L20 48 Q27 34 41 34 C55 34 55 55 42 55 C28 55 21 63 21 79 V100 C21 114 0 114 0 100 Z"/>
+  <path fill="#19151F" fill-rule="evenodd" transform="translate(143 0)" d="M0 73 C0 50 16 34 39 34 S78 50 78 73 S62 112 39 112 S0 96 0 73 Z M21 73 C21 86 29 93 39 93 S57 86 57 73 S49 53 39 53 S21 60 21 73 Z"/>
+  <path fill="#19151F" fill-rule="evenodd" transform="translate(225 0)" d="M1 49 C-4 34 16 29 21 42 L33 81 L45 43 C49 31 64 31 68 43 L80 81 L92 42 C97 29 117 34 112 49 L93 101 C88 115 71 115 67 101 L56.5 68 L46 101 C42 115 25 115 20 101 Z"/>
+  <path fill="#7625C5" fill-rule="evenodd" transform="translate(344 0)" d="M5 96 C-5 86 8 71 19 80 Q30 92 46 92 C58 92 64 88 64 81 C64 74 55 72 39 68 C17 63 4 56 4 38 C4 19 21 8 44 8 Q66 8 79 20 C89 30 76 45 65 36 Q56 28 43 28 C32 28 26 32 26 38 C26 44 34 46 51 50 C73 55 86 63 86 80 C86 101 69 112 45 112 Q20 112 5 96 Z"/>
+  <path fill="#7625C5" fill-rule="evenodd" transform="translate(440 0)" d="M0 16 C0 2 21 2 21 16 V44 Q29 34 44 34 C63 34 73 46 73 66 V100 C73 114 52 114 52 100 V69 Q52 53 38 53 C27 53 21 61 21 72 V100 C21 114 0 114 0 100 Z"/>
+  <path fill="#7625C5" fill-rule="evenodd" transform="translate(523 0)" d="M0 73 C0 50 16 34 39 34 C60 34 75 49 75 71 Q75 80 65 80 H21 C24 95 43 99 59 89 C69 82 79 96 68 104 Q56 112 40 112 C16 112 0 97 0 73 Z M21 65 H55 C52 46 25 46 21 65 Z"/>
+  <path fill="#7625C5" fill-rule="evenodd" transform="translate(608 0)" d="M0 16 C0 2 21 2 21 16 V100 C21 114 0 114 0 100 Z"/>
+  <path fill="#7625C5" fill-rule="evenodd" transform="translate(636 0)" d="M13 36 V33 C13 14 24 4 43 4 H50 C63 4 63 23 50 23 H45 Q34 23 34 33 V36 H47 C60 36 60 54 47 54 H34 V100 C34 114 13 114 13 100 V54 H10 C-2 54 -2 36 10 36 Z"/>
+</svg>

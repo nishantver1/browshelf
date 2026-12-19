@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "BrowShelf",
+    "slug": "browshelf",
+    "scheme": "browshelf",
+    "platforms": ["android"],
+    "android": {
+      "package": "com.browshelf.app",
+      "blockedPermissions": [
+        "com.google.android.c2dm.permission.RECEIVE",
+        "android.permission.WAKE_LOCK",
+        "com.google.android.gms.permission.AD_ID",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ],
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/branding/adaptive-foreground.png",
+        "backgroundColor": "#FFFFFF",
+        "monochromeImage": "./assets/branding/monochrome.png"
+      },
+      "versionCode": 2
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "./plugins/withAndroidSecurity",
+      "./plugins/withNetworkBlocking",
+      "./plugins/withPreview",
+      "./plugins/withBranding"
+    ],
+    "version": "0.1.0",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/branding/icon.png"
+  }
+}

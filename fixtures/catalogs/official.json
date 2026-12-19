@@ -1,0 +1,657 @@
+{
+  "schemaVersion": 1,
+  "id": "browshelf.official",
+  "name": "BrowShelf Official",
+  "description": "Daily challenges and replayable browser games selected for BrowShelf. Check each destination before saving.",
+  "author": "BrowShelf",
+  "version": "1.1.0",
+  "updatedAt": "2026-12-18T09:48:55Z",
+  "games": [
+    {
+      "id": "2048",
+      "title": "2048",
+      "url": "https://play2048.co/",
+      "description": "Slide tiles to combine matching numbers. Make room for your next move as you build toward 2048.",
+      "category": "Casual",
+      "tags": ["merge", "math", "logic", "free play"],
+      "daily": false
+    },
+    {
+      "id": "perfect-circle",
+      "title": "Draw a Perfect Circle",
+      "url": "https://neal.fun/perfect-circle/",
+      "category": "Casual",
+      "description": "Trace a circle around the centre point and try to improve your accuracy.",
+      "tags": ["drawing", "precision", "free play"],
+      "daily": false
+    },
+    {
+      "id": "infinite-craft",
+      "title": "Infinite Craft",
+      "url": "https://neal.fun/infinite-craft/",
+      "description": "Combine elements to discover new objects and ideas, then try mixing your discoveries.",
+      "category": "Casual",
+      "tags": ["sandbox", "alchemy", "neal", "free play"],
+      "daily": false
+    },
+    {
+      "id": "little-alchemy",
+      "title": "Little Alchemy",
+      "url": "https://littlealchemy.com/",
+      "category": "Casual",
+      "description": "Explore the original combination game by mixing air, earth, fire and water.",
+      "tags": ["elements", "crafting", "free play"],
+      "daily": false
+    },
+    {
+      "id": "little-alchemy-2",
+      "title": "Little Alchemy 2",
+      "url": "https://littlealchemy2.com/",
+      "category": "Casual",
+      "description": "Mix basic elements and combine the discoveries to build a collection of items.",
+      "tags": ["elements", "crafting", "free play"],
+      "daily": false
+    },
+    {
+      "id": "password-game",
+      "title": "The Password Game",
+      "url": "https://neal.fun/password-game/",
+      "category": "Casual",
+      "description": "Invent a fictional password that meets an expanding set of rules. Never use a real password.",
+      "tags": ["rules", "typing", "free play"],
+      "daily": false
+    },
+    {
+      "id": "costcodle",
+      "title": "Costcodle",
+      "url": "https://costcodle.com/",
+      "category": "Food",
+      "description": "Estimate prices of Costco products and compare your guesses with the receipt.",
+      "tags": ["shopping", "prices", "groceries", "daily"],
+      "daily": true
+    },
+    {
+      "id": "foodguessr",
+      "title": "FoodGuessr",
+      "url": "https://www.foodguessr.com/",
+      "category": "Food",
+      "description": "Study a dish and guess which part of the world it comes from.",
+      "tags": ["cuisine", "geography", "dishes", "daily"],
+      "daily": true
+    },
+    {
+      "id": "scrandle",
+      "title": "Scrandle",
+      "url": "https://scrandle.com/",
+      "category": "Food",
+      "description": "Compare two stadium meals and pick the one fans rated higher.",
+      "tags": ["football", "stadium", "ratings", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "gamedle",
+      "title": "Gamedle",
+      "url": "https://www.gamedle.wtf/",
+      "category": "Gaming",
+      "description": "Recognize video games by their cover art or other visual clues.",
+      "tags": ["video games", "cover art", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "guess-the-game",
+      "title": "GuessThe.Game",
+      "url": "https://guessthe.game/",
+      "category": "Gaming",
+      "description": "Identify a video game from a sequence of screenshots.",
+      "tags": ["video games", "screenshots", "daily"],
+      "daily": true
+    },
+    {
+      "id": "loldle",
+      "title": "LoLdle",
+      "url": "https://loldle.net/",
+      "category": "Gaming",
+      "description": "Identify League of Legends champions from clues such as quotes and abilities.",
+      "tags": ["league of legends", "champions", "daily"],
+      "daily": true
+    },
+    {
+      "id": "minecraftle",
+      "title": "Minecraftle",
+      "url": "https://minecraftle.zachmanson.com/",
+      "category": "Gaming",
+      "description": "Arrange ingredients on a crafting grid to discover the target recipe.",
+      "tags": ["recipes", "crafting", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "squirdle",
+      "title": "Squirdle",
+      "url": "https://squirdle.fireblend.com/",
+      "category": "Gaming",
+      "description": "Use feedback on attributes such as type and generation to identify a Pokémon.",
+      "tags": ["pokémon", "types", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "flagle",
+      "title": "Flagle",
+      "url": "https://www.flagle.io/",
+      "category": "Geography",
+      "description": "Identify a country as more of its flag is revealed.",
+      "tags": ["flags", "countries", "daily"],
+      "daily": true
+    },
+    {
+      "id": "globle",
+      "title": "Globle",
+      "url": "https://globle-game.com/",
+      "description": "Find a mystery country on the globe. Warmer colors mean your guess is closer.",
+      "category": "Geography",
+      "tags": ["countries", "map", "hot and cold", "daily"],
+      "daily": true
+    },
+    {
+      "id": "maptap",
+      "title": "MapTap",
+      "url": "https://maptap.gg/",
+      "category": "Geography",
+      "description": "Find named places on a globe and aim to land as close as possible.",
+      "tags": ["globe", "locations", "daily"],
+      "daily": true
+    },
+    {
+      "id": "travle",
+      "title": "Travle",
+      "url": "https://travle.earth/",
+      "description": "Connect two countries by naming the places you would cross along the way.",
+      "category": "Geography",
+      "tags": ["borders", "route", "map", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "wheretaken",
+      "title": "WhereTaken",
+      "url": "https://wheretaken.teuteuf.fr/",
+      "category": "Geography",
+      "description": "Identify the country or region shown in a photograph.",
+      "tags": ["countries", "photography", "daily"],
+      "daily": true
+    },
+    {
+      "id": "worldle",
+      "title": "Worldle",
+      "url": "https://worldle.teuteuf.fr/",
+      "description": "Identify a country or territory by its outline. Use distance and direction clues to narrow your guesses.",
+      "category": "Geography",
+      "tags": ["map", "silhouette", "countries", "daily"],
+      "daily": true
+    },
+    {
+      "id": "chronophoto",
+      "title": "Chronophoto",
+      "url": "https://www.chronophoto.app/",
+      "category": "History",
+      "description": "Look for clues in a photograph and estimate the year it was taken.",
+      "tags": ["photography", "dates", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "timeguessr",
+      "title": "TimeGuessr",
+      "url": "https://timeguessr.com/",
+      "description": "Study a historical photograph, then pick where and when it was taken.",
+      "category": "History",
+      "tags": ["history", "photos", "dates", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "daily-chess",
+      "title": "Daily Chess Puzzle",
+      "url": "https://www.chess.com/daily",
+      "category": "Logic",
+      "description": "Work out the winning line in the featured chess position.",
+      "tags": ["chess", "tactics", "daily"],
+      "daily": true
+    },
+    {
+      "id": "domino-fit",
+      "title": "Domino Fit",
+      "url": "https://dominofit.isotropic.us/",
+      "category": "Logic",
+      "description": "Fit dominoes on the board so their dots meet the required totals.",
+      "tags": ["dominoes", "sums", "daily"],
+      "daily": true
+    },
+    {
+      "id": "enclose-horse",
+      "title": "enclose.horse",
+      "url": "https://www.enclose.horse/",
+      "category": "Logic",
+      "description": "Place fences around a horse to give it the largest enclosed meadow you can.",
+      "tags": ["fences", "area", "daily"],
+      "daily": true
+    },
+    {
+      "id": "hashi",
+      "title": "Hashi",
+      "url": "https://www.puzzle-bridges.com/",
+      "category": "Logic",
+      "description": "Connect islands without crossing bridges and match each island's bridge count.",
+      "tags": ["bridges", "islands", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "kakuro",
+      "title": "Kakuro",
+      "url": "https://www.puzzle-kakuro.com/",
+      "category": "Logic",
+      "description": "Fill crossing runs with distinct digits that add up to their clues.",
+      "tags": ["math", "sums", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "lichess-puzzles",
+      "title": "Lichess Puzzles",
+      "url": "https://lichess.org/training",
+      "category": "Logic",
+      "description": "Find the strongest sequence of moves in a chess position.",
+      "tags": ["chess", "tactics", "free play"],
+      "daily": false
+    },
+    {
+      "id": "light-up",
+      "title": "Light Up",
+      "url": "https://www.puzzle-light-up.com/",
+      "category": "Logic",
+      "description": "Illuminate every open cell without letting two bulbs shine on each other.",
+      "tags": ["lights", "akari", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "mathler",
+      "title": "Mathler",
+      "url": "https://www.mathler.com/",
+      "category": "Logic",
+      "description": "Find the hidden arithmetic expression that equals the displayed target.",
+      "tags": ["math", "arithmetic", "daily"],
+      "daily": true
+    },
+    {
+      "id": "nerdle",
+      "title": "Nerdle",
+      "url": "https://nerdlegame.com/",
+      "category": "Logic",
+      "description": "Guess a valid equation and use colour hints to place the digits and operators.",
+      "tags": ["math", "equations", "daily"],
+      "daily": true
+    },
+    {
+      "id": "nonograms",
+      "title": "Nonograms",
+      "url": "https://www.puzzle-nonograms.com/",
+      "category": "Logic",
+      "description": "Shade cells according to the lengths of the runs in each row and column.",
+      "tags": ["grid", "pictures", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "nurikabe",
+      "title": "Nurikabe",
+      "url": "https://www.puzzle-nurikabe.com/",
+      "category": "Logic",
+      "description": "Separate numbered islands with a connected sea of shaded cells.",
+      "tags": ["islands", "grid", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "shikaku",
+      "title": "Shikaku",
+      "url": "https://www.puzzle-shikaku.com/",
+      "category": "Logic",
+      "description": "Divide the board into rectangles whose areas match the numbers inside them.",
+      "tags": ["area", "rectangles", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "slitherlink",
+      "title": "Slitherlink",
+      "url": "https://www.puzzle-loop.com/",
+      "category": "Logic",
+      "description": "Draw one loop along grid edges while satisfying the numbers inside the squares.",
+      "tags": ["loop", "edges", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "sudoku",
+      "title": "Sudoku",
+      "url": "https://sudoku.com/",
+      "description": "Fill a nine-by-nine grid so each row, column and box contains the digits one through nine.",
+      "category": "Logic",
+      "tags": ["numbers", "deduction", "pencil", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "tents",
+      "title": "Tents",
+      "url": "https://www.puzzle-tents.com/",
+      "category": "Logic",
+      "description": "Pair trees with tents while matching row and column counts and keeping tents apart.",
+      "tags": ["trees", "grid", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "cinenerdle",
+      "title": "CineNerdle",
+      "url": "https://www.cinenerdle.app/",
+      "category": "Movies",
+      "description": "Solve film puzzles by finding connections between movie clues.",
+      "tags": ["cinema", "connections", "daily"],
+      "daily": true
+    },
+    {
+      "id": "framed",
+      "title": "Framed",
+      "url": "https://framed.wtf/",
+      "description": "Name a movie from a still image. A new frame appears after each missed guess.",
+      "category": "Movies",
+      "tags": ["film", "cinema", "photos", "daily"],
+      "daily": true
+    },
+    {
+      "id": "bandle",
+      "title": "Bandle",
+      "url": "https://bandle.app/",
+      "category": "Music",
+      "description": "Listen for a familiar song as more instruments join the arrangement.",
+      "tags": ["audio", "songs", "daily"],
+      "daily": true
+    },
+    {
+      "id": "spotle",
+      "title": "Spotle",
+      "url": "https://spotle.io/",
+      "category": "Music",
+      "description": "Narrow down a mystery artist using clues including genre and debut year.",
+      "tags": ["artists", "genres", "daily"],
+      "daily": true
+    },
+    {
+      "id": "38-0",
+      "title": "38-0",
+      "url": "https://www.38-0.org/",
+      "category": "Sports",
+      "description": "Pick a starting eleven from club and decade draws, then simulate a Premier League season.",
+      "tags": ["football", "soccer", "draft", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "7-0",
+      "title": "7-0",
+      "url": "https://7-0game.com/",
+      "category": "Sports",
+      "description": "Choose a formation and draft World Cup players from different eras to chase seven wins.",
+      "tags": [
+        "football",
+        "soccer",
+        "world cup",
+        "draft",
+        "daily",
+        "free play"
+      ],
+      "daily": true
+    },
+    {
+      "id": "82-0",
+      "title": "82-0",
+      "url": "https://www.82-0.com/",
+      "category": "Sports",
+      "description": "Build an all-time basketball roster and see whether it can win every game of an 82-game season.",
+      "tags": ["basketball", "nba", "draft", "free play"],
+      "daily": false
+    },
+    {
+      "id": "immaculate-grid",
+      "title": "Immaculate Grid",
+      "url": "https://new.immaculategrid.com/immaculate-grid/",
+      "category": "Sports",
+      "description": "Name baseball players who meet both the row and column conditions of a nine-cell grid.",
+      "tags": ["baseball", "mlb", "grid", "daily"],
+      "daily": true
+    },
+    {
+      "id": "missing-xi",
+      "title": "Missing XI",
+      "url": "https://playfutbol.app/games/missing-xi/",
+      "category": "Sports",
+      "description": "Use ten starters from a historic football final to identify the missing teammate.",
+      "tags": ["football", "soccer", "lineup", "daily"],
+      "daily": true
+    },
+    {
+      "id": "poeltl",
+      "title": "Poeltl",
+      "url": "https://poeltl.nbpa.com/landing-page",
+      "category": "Sports",
+      "description": "Use the feedback from each guess to identify the mystery NBA player in eight attempts.",
+      "tags": ["nba", "basketball", "players", "daily"],
+      "daily": true
+    },
+    {
+      "id": "daily-tens",
+      "title": "Daily Tens",
+      "url": "https://dailytens.com/",
+      "category": "Trivia",
+      "description": "Try to name all ten entries on the day's top-ten list.",
+      "tags": ["lists", "ranking", "daily"],
+      "daily": true
+    },
+    {
+      "id": "krillion",
+      "title": "Krillion",
+      "url": "https://krillion.io/",
+      "description": "Give answers to a trivia prompt and see how deep you can dive by finding rare ones.",
+      "category": "Trivia",
+      "tags": ["quiz", "rare answers", "ocean", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "contexto",
+      "title": "Contexto",
+      "url": "https://contexto.me/",
+      "description": "Guess a secret word by meaning. Each guess gets a rank showing how close it is to the answer.",
+      "category": "Word",
+      "tags": ["semantic", "language", "association", "daily"],
+      "daily": true
+    },
+    {
+      "id": "minute-cryptic",
+      "title": "Minute Cryptic",
+      "url": "https://www.minutecryptic.com/",
+      "category": "Word",
+      "description": "Untangle the definition and wordplay in a cryptic crossword clue.",
+      "tags": ["crossword", "wordplay", "daily"],
+      "daily": true
+    },
+    {
+      "id": "quordle",
+      "title": "Quordle",
+      "url": "https://www.merriam-webster.com/games/quordle/",
+      "description": "Solve four five-letter words at once. Every guess gives clues on all four boards.",
+      "category": "Word",
+      "tags": ["spelling", "merriam-webster", "letters", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "redactle",
+      "title": "Redactle",
+      "url": "https://redactle.net/",
+      "category": "Word",
+      "description": "Reveal words in an obscured Wikipedia article and work out its title.",
+      "tags": ["wikipedia", "articles", "daily"],
+      "daily": true
+    },
+    {
+      "id": "semantle",
+      "title": "Semantle",
+      "url": "https://semantle.com/",
+      "category": "Word",
+      "description": "Use semantic similarity scores to steer your guesses toward a secret word.",
+      "tags": ["meaning", "similarity", "daily"],
+      "daily": true
+    },
+    {
+      "id": "squareword",
+      "title": "Squareword",
+      "url": "https://squareword.org/",
+      "category": "Word",
+      "description": "Guess five-letter words to fill a square whose rows and columns form words.",
+      "tags": ["grid", "letters", "daily"],
+      "daily": true
+    },
+    {
+      "id": "waffle",
+      "title": "Waffle",
+      "url": "https://wafflegame.net/",
+      "category": "Word",
+      "description": "Swap letters to solve a set of crossing words in a limited number of moves.",
+      "tags": ["letters", "swaps", "daily"],
+      "daily": true
+    },
+    {
+      "id": "animedle",
+      "title": "Animedle",
+      "url": "https://animedle.org/",
+      "description": "Compare traits across manga series to narrow down the mystery character.",
+      "category": "Anime",
+      "tags": ["characters", "manga", "daily"],
+      "daily": true
+    },
+    {
+      "id": "aniguess",
+      "title": "AniGuess",
+      "url": "https://aniguess.moe/",
+      "description": "Identify the anime in six guesses. Switch between daily and endless rounds.",
+      "category": "Anime",
+      "tags": ["images", "unlimited", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "anirift",
+      "title": "Anirift",
+      "url": "https://anirift.net/",
+      "description": "Solve character and screenshot puzzles or try an endless Hardcore run.",
+      "category": "Anime",
+      "tags": ["characters", "screenshots", "unlimited", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "guess-the-anime",
+      "title": "Guess the Anime",
+      "url": "https://guesstheani.me/",
+      "description": "Name a series or film in five tries as new frames appear. Explore previous days in the archive.",
+      "category": "Anime",
+      "tags": ["screenshots", "archive", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "narutodle",
+      "title": "Narutodle",
+      "url": "https://narutodle.net/",
+      "description": "Recognize a Naruto character from an eye, a quote or a jutsu animation.",
+      "category": "Anime",
+      "tags": ["Naruto", "characters", "jutsu", "daily"],
+      "daily": true
+    },
+    {
+      "id": "onepiecedle",
+      "title": "Onepiecedle",
+      "url": "https://onepiecedle.net/",
+      "description": "Identify a One Piece character from a wanted poster, laugh or Devil Fruit clue.",
+      "category": "Anime",
+      "tags": ["One Piece", "characters", "daily"],
+      "daily": true
+    },
+    {
+      "id": "dragonballdle",
+      "title": "Dragonballdle",
+      "url": "https://www.dragonballdle.app/",
+      "description": "Compare species and origins to find the Dragon Ball character of the day.",
+      "category": "Anime",
+      "tags": ["Dragon Ball", "characters", "daily"],
+      "daily": true
+    },
+    {
+      "id": "bleachdle",
+      "title": "Bleachdle",
+      "url": "https://bleachdle.org/",
+      "description": "Use character clues to solve the daily Bleach puzzle or switch to unlimited play.",
+      "category": "Anime",
+      "tags": ["Bleach", "characters", "unlimited", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "jujutsudle",
+      "title": "Jujutsudle",
+      "url": "https://jujutsudle.com/",
+      "description": "Guess the Jujutsu Kaisen character by comparing the traits of each candidate.",
+      "category": "Anime",
+      "tags": ["Jujutsu Kaisen", "characters", "jjk", "daily"],
+      "daily": true
+    },
+    {
+      "id": "pokedle",
+      "title": "Pokédle",
+      "url": "https://www.pokedle.net/",
+      "description": "Identify a Pokémon from its silhouette, a blurry card or a Pokédex clue.",
+      "category": "Anime",
+      "tags": ["Pokémon", "pokemon", "pokedle", "daily"],
+      "daily": true
+    },
+    {
+      "id": "first-notes",
+      "title": "First Notes",
+      "url": "https://anicodle.com/first-notes/",
+      "description": "Name the anime from its opening. Each miss gives you more music to work with.",
+      "category": "Anime",
+      "tags": ["opening", "music", "AniCodle", "daily"],
+      "daily": true
+    },
+    {
+      "id": "endless-notes",
+      "title": "Endless Notes",
+      "url": "https://anicodle.com/endless-notes/",
+      "description": "Practice recognizing opening songs with unlimited rounds of audio clues.",
+      "category": "Anime",
+      "tags": ["opening", "music", "AniCodle", "unlimited", "free play"],
+      "daily": false
+    },
+    {
+      "id": "aniquiz-ending",
+      "title": "AniQuiz Ending",
+      "url": "https://aniquiz.app/modes/ed",
+      "description": "Match ending themes to shows in a timed set of fifteen or keep going until a miss.",
+      "category": "Anime",
+      "tags": ["ending", "music", "unlimited", "free play"],
+      "daily": false
+    },
+    {
+      "id": "songless-anime",
+      "title": "Songless Anime",
+      "url": "https://www.songless.online/unlimited/anime/",
+      "description": "Listen to short anime music clips and request longer hints before guessing.",
+      "category": "Anime",
+      "tags": ["songs", "music", "unlimited", "free play"],
+      "daily": false
+    },
+    {
+      "id": "anime-music-quiz",
+      "title": "Anime Music Quiz",
+      "url": "https://animemusicquiz.com/",
+      "description": "Identify shows by ear in customizable music quizzes. Expect an account prompt.",
+      "category": "Anime",
+      "tags": ["music", "amq", "multiplayer", "free play"],
+      "daily": false
+    }
+  ]
+}

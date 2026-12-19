@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "browshelf.sample",
+  "name": "Sample games",
+  "description": "A selection from the offline shelf.",
+  "author": "BrowShelf",
+  "version": "2.0",
+  "updatedAt": "2026-12-17T00:00:00Z",
+  "games": []
+}

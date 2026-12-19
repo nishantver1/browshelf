@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "browshelf.sample",
+  "name": "Sample games",
+  "description": "A selection from the offline shelf.",
+  "author": "BrowShelf",
+  "version": "1.0",
+  "updatedAt": "2026-12-17T00:00:00Z",
+  "games": [
+    {
+      "id": "krillion",
+      "title": "Krillion",
+      "url": "https://krillion.io/",
+      "description": "Give answers to a trivia prompt and see how deep you can dive by finding rare ones.",
+      "category": "Trivia",
+      "tags": [
+        "quiz",
+        "rare answers",
+        "ocean"
+      ],
+      "daily": true
+    },
+    {
+      "id": "contexto",
+      "title": "Contexto",
+      "url": "https://contexto.me/",
+      "description": "Guess a secret word by meaning. Each guess gets a rank showing how close it is to the answer.",
+      "category": "Word games",
+      "tags": [
+        "semantic",
+        "language",
+        "association"
+      ],
+      "daily": true
+    },
+    {
+      "id": "quordle",
+      "title": "Quordle",
+      "url": "https://www.merriam-webster.com/games/quordle/",
+      "description": "Solve four five-letter words at once. Every guess gives clues on all four boards.",
+      "category": "Word games",
+      "tags": [
+        "spelling",
+        "Merriam-Webster",
+        "letters"
+      ],
+      "daily": true
+    },
+    {
+      "id": "worldle",
+      "title": "Worldle",
+      "url": "https://worldle.teuteuf.fr/",
+      "description": "Identify a country or territory by its outline. Use distance and direction clues to narrow your guesses.",
+      "category": "Geography",
+      "tags": [
+        "map",
+        "silhouette",
+        "countries"
+      ],
+      "daily": true
+    },
+    {
+      "id": "globle",
+      "title": "Globle",
+      "url": "https://globle-game.com/",
+      "description": "Find a mystery country on the globe. Warmer colors mean your guess is closer.",
+      "category": "Geography",
+      "tags": [
+        "countries",
+        "map",
+        "hot and cold"
+      ],
+      "daily": true
+    },
+    {
+      "id": "travle",
+      "title": "Travle",
+      "url": "https://travle.earth/",
+      "description": "Connect two countries by naming the places you would cross along the way.",
+      "category": "Geography",
+      "tags": [
+        "borders",
+        "route",
+        "map"
+      ],
+      "daily": true
+    },
+    {
+      "id": "timeguessr",
+      "title": "TimeGuessr",
+      "url": "https://timeguessr.com/",
+      "description": "Study a historical photograph, then pick where and when it was taken.",
+      "category": "Geography",
+      "tags": [
+        "history",
+        "photos",
+        "dates"
+      ],
+      "daily": true
+    },
+    {
+      "id": "framed",
+      "title": "Framed",
+      "url": "https://framed.wtf/",
+      "description": "Name a movie from a still image. A new frame appears after each missed guess.",
+      "category": "Trivia",
+      "tags": [
+        "film",
+        "cinema",
+        "photos"
+      ],
+      "daily": true
+    },
+    {
+      "id": "sudoku",
+      "title": "Sudoku",
+      "url": "https://sudoku.com/",
+      "description": "Fill a nine-by-nine grid so each row, column and box contains the digits one through nine.",
+      "category": "Logic",
+      "tags": [
+        "numbers",
+        "deduction",
+        "pencil"
+      ],
+      "daily": true
+    },
+    {
+      "id": "2048",
+      "title": "2048",
+      "url": "https://play2048.co/",
+      "description": "Slide tiles to combine matching numbers. Make room for your next move as you build toward 2048.",
+      "category": "Casual",
+      "tags": [
+        "merge",
+        "math",
+        "logic"
+      ],
+      "daily": false
+    },
+    {
+      "id": "infinite-craft",
+      "title": "Infinite Craft",
+      "url": "https://neal.fun/infinite-craft/",
+      "description": "Combine elements to discover new objects and ideas, then try mixing your discoveries.",
+      "category": "Creative",
+      "tags": [
+        "sandbox",
+        "alchemy",
+        "Neal"
+      ],
+      "daily": false
+    }
+  ]
+}

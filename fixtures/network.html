@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BrowShelf network check</title>
+  <h1>Network check</h1>
+  <p id="game">Game pending</p>
+  <p id="ad">Mock ad pending</p>
+  <button onclick="probe()">Repeat</button>
+  <script>
+    function probe() {
+      const nonce = Date.now()
+      for (const [id, file] of [
+        ['game', 'game.svg'],
+        ['ad', 'mock-ad.svg'],
+      ]) {
+        const label = document.getElementById(id)
+        const image = new Image()
+        label.textContent = file + ' pending'
+        image.onload = () => (label.textContent = file + ' loaded')
+        image.onerror = () => (label.textContent = file + ' unavailable')
+        image.src = 'http://localhost:8099/' + file + '?' + nonce
+      }
+    }
+    probe()
+  </script>
+</html>

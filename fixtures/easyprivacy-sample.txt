@@ -1,0 +1,6 @@
+[Adblock Plus 1.1]
+! Title: EasyPrivacy
+||metrics.example^
+@@||ads.example/consent/
+@@||cdn.example/promo/login/slot.js
+@@||googleads.g.doubleclick.net/safe/

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Game suggestions, broken listings and WebView compatibility
+    url: https://github.com/nishantver1/browshelf-catalog/issues/new/choose
+    about: Submit game-specific reports to the catalog maintainers.

@@ -1,0 +1,24 @@
+[Adblock Plus 2.0]
+! Title: EasyList
+! Synthetic BrowShelf test rules
+||ads.example^
+@@||ads.example/assets/ui/
+||cdn.example/promo/*/slot.js
+||context.example^$domain=game.example
+##.advertisement
+game.example###ad-slot
+game.example#@#.advertisement
+||ignored.example^$third-party
+||other.example^$image
+||no.example^$domain=~game.example
+||ignored.example/*wild*
+/unsafe.*/
+##iframe
+##.container
+game.example##+js(unsafe)
+##.ad-slot{display:none}
+!#if env_chromium
+||conditional.example^
+!#endif
+||broken..example^
+##
