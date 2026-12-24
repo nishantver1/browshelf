@@ -55,7 +55,40 @@ In **Browse → Sources**, choose **Preview official catalog** or enter a direct
 
 ## Screenshots
 
-Android captures are pending. The [capture checklist](docs/screenshots/README.md) covers Library, Browse, the player, reminders, filtering and both themes.
+<table align="center">
+  <tr>
+    <td align="center" valign="top">
+      <a href="docs/screenshots/library.jpg"><img src="docs/screenshots/library.jpg" width="240" alt="Saved games with category filters and favourite stars"></a><br>
+      <strong>Library</strong><br>
+      Find games by category
+    </td>
+    <td align="center" valign="top">
+      <a href="docs/screenshots/browse.jpg"><img src="docs/screenshots/browse.jpg" width="240" alt="Catalog sources with a preview button and URL field"></a><br>
+      <strong>Browse</strong><br>
+      Preview a community catalog
+    </td>
+    <td align="center" valign="top">
+      <a href="docs/screenshots/reminder.jpg"><img src="docs/screenshots/reminder.jpg" width="240" alt="Wordle reminder with daily, weekly and custom schedules"></a><br>
+      <strong>Reminders</strong><br>
+      Set a recurring reminder
+    </td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td align="center" valign="top">
+      <a href="docs/screenshots/contentblocking.jpg"><img src="docs/screenshots/contentblocking.jpg" width="240" alt="Controls for pop-ups, ads and trackers"></a><br>
+      <strong>Content blocking</strong><br>
+      Choose which filters to enable
+    </td>
+    <td align="center" valign="top">
+      <a href="docs/screenshots/blockingstats.jpg"><img src="docs/screenshots/blockingstats.jpg" width="240" alt="Daily counts of blocked network requests"></a><br>
+      <strong>Blocking statistics</strong><br>
+      Review seven days of activity
+    </td>
+  </tr>
+</table>
 
 ## How it works
 
